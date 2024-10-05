@@ -12,7 +12,7 @@ There are three modes for handling translations, controlled by the `criterias_tr
 - `ONLY_COMPATIBLE`: Translates criteria only when there is a clear, compatible translation available in the format advancements.{root-advancement-id}.{advancement-id}.criteria.{criterion-name}. Ideal for users who want basic translations of common criteria while avoiding potential performance impacts from trying to translate every item.
 - `TRY_TO_TRANSLATE`: Attempts to translate all criteria by querying in-game objects such as blocks, biomes, and items. This method may occasionally produce incorrect results and can impact performance, especially when dealing with large numbers of criteria. Recommended for those who prefer fully translated advancement criteria, even at the cost of potential performance issues or inaccurate translations.
 
-## Create our translations
+## Create your translations
 As a mod developer or community contributor, you can add your own translations for specific criteria by providing the appropriate translation key. Here’s how you can contribute:
 1. **Identify the Criterion**:
 
@@ -34,7 +34,7 @@ Use the format: `advancements.{root-advancement-id}.{advancement-id}.criteria.{c
 
 After adding the translation key, ensure that the criterion displays correctly in-game by checking the advancements screen.
 
-## Example for ressource/data pack makers :
+## Example for ressource/data pack makers
 ### Advancement file
 _(e.g.: `data/achievements/exploration/master_explorer.json`)_
 ```json
