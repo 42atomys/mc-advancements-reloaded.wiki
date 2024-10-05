@@ -35,7 +35,8 @@ Use the format: `advancements.{root-advancement-id}.{advancement-id}.criteria.{c
 After adding the translation key, ensure that the criterion displays correctly in-game by checking the advancements screen.
 
 ## Example for ressource/data pack makers :
-### Advancement file (e.g.: `data/achievements/exploration/master_explorer.json`)
+### Advancement file
+_(e.g.: `data/achievements/exploration/master_explorer.json`)_
 ```json
 {
   "display": {
@@ -53,7 +54,8 @@ After adding the translation key, ensure that the criterion displays correctly i
 }
 ```
 
-### Localization File (e.g., ` en_us.json`):
+### Localization File
+_(e.g., ` en_us.json`)_
 ```json
 {
   "advancements.exploration.master_explorer.criteria.desert": "Visit the Desert"
