@@ -23,6 +23,12 @@ Each criterion within an advancement has a unique path and namespace. For exampl
 Use the format: `advancements.{root-advancement-id}.{advancement-id}.criteria.{criterion-name}`
 > Example: `advancements.adventure.adventuring_time.criteria.forest`
 
+> [!WARNING]
+> When the achievement don't have any parent (root achievement), the `{root-advancement-id}` arent present. 
+> 
+> So the correct format in this case ONLY are `advancements.{advancement-id}.criteria.{criterion-name}`
+> > Example: `advancements.adventuring_time.criteria.forest`
+
 3. **Add Translation to the Localization File**:
 
  Once you have the correct translation key, add it to your mod’s localization files (`en_us.json`, `fr_fr.json`, etc.).
